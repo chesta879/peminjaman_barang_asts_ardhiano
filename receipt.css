@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Arial,"Segoe UI",sans-serif;color:#202923;background:#eef2ed}
+.receipt-page{padding:18px 12px 36px}
+.receipt-sheet{width:min(100%,400px);margin:0 auto;padding:26px 24px;background:#fff;border:1px solid #e0e7e0;border-radius:12px;box-shadow:0 12px 36px rgba(24,49,34,.12)}
+.receipt-brand{display:flex;justify-content:center;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px dashed #bfc9c0}
+.receipt-brand img{width:42px;height:42px;flex:none}.receipt-brand strong,.receipt-brand span,.receipt-brand small{display:block}.receipt-brand strong{font-size:15px;letter-spacing:1px}.receipt-brand span{margin-top:2px;color:#526658;font-size:9px;font-weight:700;letter-spacing:.75px}.receipt-brand small{margin-top:3px;color:#778178;font-size:9px}
+.receipt-heading{text-align:center;padding:14px 0 12px}.receipt-heading p{margin:0;color:#637a68;font-size:8px;font-weight:800;letter-spacing:1.4px}.receipt-heading h1{margin:5px 0;font-size:19px;line-height:1.2}.receipt-heading>span{color:#68756b;font-size:9px}
+.receipt-barcode{padding:8px 4px 9px;border-top:1px solid #e7ece7;border-bottom:1px solid #e7ece7;text-align:center;break-inside:avoid;page-break-inside:avoid}.receipt-barcode p{margin:0 0 4px;color:#68756b;font-size:7px;font-weight:800;letter-spacing:1px}.receipt-barcode canvas{display:block;width:100%;height:auto;max-height:70px}.receipt-barcode strong{display:block;margin-top:2px;font-family:Consolas,"Courier New",monospace;font-size:9px;letter-spacing:.8px}
+.receipt-section{padding:11px 0;border-top:1px solid #e7ece7;break-inside:avoid;page-break-inside:avoid}.receipt-section h2{margin:0 0 8px;font-size:10px}.receipt-section dl{display:grid;gap:6px;margin:0}.receipt-section dl>div{display:flex;justify-content:space-between;align-items:flex-start;gap:9px;font-size:9px;line-height:1.35}.receipt-section dt{color:#68756b}.receipt-section dd{margin:0;text-align:right;font-weight:700;color:#26392c}
+.receipt-item{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:9px;border:1px solid #e0e7e0;border-radius:7px;background:#fafcfa;font-size:10px}.receipt-item strong,.receipt-item small{display:block}.receipt-item small{margin-top:3px;color:#68756b;font-size:8px;line-height:1.4}.receipt-item>b{white-space:nowrap}
+.receipt-status{display:inline-block;padding:3px 7px;border-radius:15px;background:#edf2ed;color:#48664e;font-size:8px}.receipt-status.menunggu{background:#fbf2dd;color:#88681f}.receipt-status.ditolak{background:#f8e9e6;color:#984f47}
+.receipt-section .receipt-total{margin:2px -8px 0;padding:8px;border-radius:6px;background:#f3f7f3}.receipt-total dt{font-weight:800;color:#405d47}.receipt-total dd{font-size:12px;color:#2f6943}.receipt-note{margin:9px 0 0;padding:7px 8px;border-left:3px solid #c9a253;background:#faf7ef;color:#5e594a;font-size:9px;line-height:1.5}
+.receipt-signatures{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:9px 0 0;padding:13px 0 5px;border-top:1px dashed #bfc9c0;break-inside:avoid}.receipt-signatures div{min-height:44px;display:flex;flex-direction:column;justify-content:space-between;text-align:center}.receipt-signatures span{font-size:8px;color:#68756b}.receipt-signatures b{font-size:8px;font-weight:600}
+.receipt-footer{display:flex;justify-content:space-between;gap:8px;padding-top:9px;border-top:1px solid #e7ece7;color:#788279;font-size:7px}.receipt-controls{display:flex;justify-content:center;gap:8px;margin-top:15px}
+.receipt-controls button{min-height:36px;padding:8px 13px;border:1px solid #d9e2da;border-radius:7px;background:#fff;color:#31483a;font-weight:700;cursor:pointer}.receipt-controls .primary{border-color:#315f49;background:#315f49;color:#fff}
+@page{size:58mm 297mm;margin:2mm}
+@media print{
+  html,body{width:100%;min-height:0;background:#fff}
+  .receipt-page{padding:0}
+  .receipt-sheet{width:54mm;max-width:54mm;margin:0 auto;padding:0;border:0;border-radius:0;box-shadow:none}
+  .receipt-brand{padding-bottom:8px}.receipt-brand img{width:32px;height:32px}
+  .receipt-heading{padding:8px 0}.receipt-heading h1{font-size:15px}.receipt-barcode{padding:5px 3px}.receipt-barcode p{font-size:6px}.receipt-barcode canvas{height:11mm;max-height:none}.receipt-barcode strong{font-size:8px}
+  .receipt-section{padding:7px 0}.receipt-section h2{font-size:9px}.receipt-section dl{gap:4px}.receipt-section dl>div{font-size:8px}
+  .receipt-item{padding:7px;font-size:9px}.receipt-item small{font-size:7px}
+  .receipt-note{font-size:8px}.receipt-signatures{padding-top:9px}.receipt-footer{font-size:6px}
+  .receipt-controls{display:none!important}
+  .receipt-sheet,.receipt-section,.receipt-signatures{break-inside:avoid;page-break-inside:avoid}
+}

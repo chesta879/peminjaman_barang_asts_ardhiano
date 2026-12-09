@@ -1,0 +1,2 @@
+<section class="page-heading"><div><p class="eyebrow">JEJAK OPERASI</p><h2>Log aktivitas</h2></div></section>
+<section class="panel"><div class="activity-list log-list"><?php foreach($activity as $row):?><div><span class="activity-dot"></span><p><b><?=e($row['aktivitas'])?></b><small><?=e($row['keterangan'])?> · <?=e($row['nama_lengkap']??'Sistem')?></small></p><time><?=date('d/m/Y H:i',strtotime($row['waktu']))?></time></div><?php endforeach;?></div></section>
